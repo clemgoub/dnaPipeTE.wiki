@@ -1,6 +1,7 @@
-<h1>1 - INSTALLATION</h1>
+Installing dnaPipeTE
+====================
 
-If you encounter some issues during installation, do not hesitate to [ask for help](https://github.com/clemgoub/dnaPipeTE/issues) !
+We've try to make the process as smooth as possible, but if you encounter some issues during the installation, do not hesitate to [ask for help](https://github.com/clemgoub/dnaPipeTE/issues) !
 
 ## System requirement
 
