@@ -4,4 +4,8 @@
   * [Dependencies](https://github.com/clemgoub/dnaPipeTE/wiki/Installing-dnaPipeTE#dependencies)
   * [Installation](https://github.com/clemgoub/dnaPipeTE/wiki/Installing-dnaPipeTE#installation)
   * [Testing dnaPipeTE installation](https://github.com/clemgoub/dnaPipeTE/wiki/Installing-dnaPipeTE#testing-dnapipete-installation)
-
+* [Running dnaPipeTE](https://github.com/clemgoub/dnaPipeTE/wiki/Running-dnaPIpeTE)
+  * [For the impatient](https://github.com/clemgoub/dnaPipeTE/wiki/Running-dnaPIpeTE#for-the-impatient)
+  * [Step by step analysis](https://github.com/clemgoub/dnaPipeTE/wiki/Running-dnaPIpeTE#step-by-step-dnapipete-analysis)
+    * [Input files](https://github.com/clemgoub/dnaPipeTE/wiki/Running-dnaPIpeTE#input-files)
+    * [Running dnaPipeTE](https://github.com/clemgoub/dnaPipeTE/wiki/Running-dnaPIpeTE#running-dnapipete)
