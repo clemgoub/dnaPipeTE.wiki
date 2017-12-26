@@ -60,6 +60,35 @@ Many reports are compiled on the [Animal Genome Size Database](http://www.genome
 
 If the genome size is unknown, you can use the alternate option `-sample_size` by directly controlling the number of reads per sample.
 
+* `-cpu`:
+
+We highly recommend you to run dnaPipeTE on multiple cpu. Most of the steps are parallelized including Trinity, RepeatMasker and blastn.
+
+* RepeatMasker parameters:
+
+  * `-species` If you don't specify any option, dnaPipeTE will run RepeatMasker on the complete Repbase release. To fasten the analysis, you can restrict RepeatMasker to search repeat for certain clades using `-species` option. Here are the restrictions according to the RepeatMasker help:
+  
+  ```
+   -species <query species>
+        Specify the species or clade of the input sequence. The species name
+        must be a valid NCBI Taxonomy Database species name and be contained
+        in the RepeatMasker repeat database. Some examples are:
+
+          -species human
+          -species mouse
+          -species rattus
+          -species "ciona savignyi"
+          -species arabidopsis
+
+        Other commonly used species:
+
+        mammal, carnivore, rodentia, rat, cow, pig, cat, dog, chicken, fugu,
+        danio, "ciona intestinalis" drosophila, anopheles, elegans,
+        diatoaea, artiodactyl, arabidopsis, rice, wheat, and maize
+  ```
+
+  * `-RM_t` or RepeatMasker threshold. This parameter allows you to control the sensitivity level of the annotation. Sometimes, especially if you work with a species with a few relatives in Rebpase, the annotation given to your dnaPipeTE contigs by RepeatMasker can be wrong. To control this, you can set a threshold such as only the RepeatMasker hits covering enough % of the dnaPipeTE contig will be kept. Otherwise the contig will be classified as unknown. For example, with `-RM_t 0.20` the RepeatMasker hit must cover at least 20% of the contig to be kept.
+
 ## Description of dnaPipeTE outputs
 
 ## Choice of an appropriate sample size
