@@ -55,7 +55,8 @@ Below is the list of all the dnaPipeTE arguments. Right after this table, you wi
    * `-genome_size`+`-genome_coverage` vs `-sample_size`:
 
 The standard usage of dnaPipeTE is to provide a size for the different samples or reads that will be used, using the combination of `-genome_size` (in bp) and `-genome_coverage` (in X). A typical run is done with `-genome_coverage 0.25` to `0.5`, but see [this section]() for more details. We recommend to use genome size estimates (ideally from flow cytometry) if available instead of assembly size, since many recent transposable elements might have been collapsed and/or have generated breaks leading to inaccurate genome size. 
-Many reports are compiled [Animal Genome Size Database](http://www.genomesize.com/search.php) updated by T. Ryan Gregory; flow cytometry reports are marked as "FCM". To convert the C value in bp, you can use this formula: Genome Size (bp) = C x 978,000,000 
+
+Many reports are compiled on the [Animal Genome Size Database](http://www.genomesize.com/search.php) updated by T. Ryan Gregory; flow cytometry reports are marked as "FCM". To convert the C value in bp, you can use this formula: Genome Size (bp) = C x 978,000,000 
 
 If the genome size is unknown, you can use the alternate option `-sample_size` by directly controlling the number of reads per sample.
 
