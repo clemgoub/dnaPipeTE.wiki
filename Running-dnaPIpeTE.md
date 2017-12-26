@@ -46,7 +46,7 @@ Below is the list of all the dnaPipeTE arguments. Right after this table, you wi
 |-genome_coverage | FLOAT | coverage of the genome for each sample [use it with -genome_size; if used, do not use -sample_size] Ex: 0.1 for 0.1X coverage per sample |
 |-sample_size | INTEGER | number of reads to sample [use without -genome_size and -genome_coverage] |
 |-RM_lib | PATH_TO_FILE.fasta | path to custom repeat library for RepeatMasker. The format myst be a valid .fasta file with for each repeat the following name: >Repeat_name#CLASS/Subclass with CLASS in "DNA, LINE, LTR, SINE, MITE, Helitron, Simple Repeat, Satellite" (if not set, default is to use RepeatMasker database) |
-|-species | STRING | RepeatMasker library to use. Must be a valid NCBI for species or clade ex: homo,drosophila, "ciona savignyi". By default "All" is used. Do not used with -RM_lib |
+|-species | STRING | RepeatMasker library to use. Must be a valid NCBI for species or clade ex: homo,drosophila, "ciona savignyi". By default "All" is used. Do not use with -RM_lib |
 |-RM_t |FLOAT| Annotation threshold: minimal percentage of the query (dnaPipeTE contig) aligned on the repeat to keep the anotation from RepeatMasker. Ex: 0.2 for 20% of query in db |
 |-keep_Trinity_output | | Keep Trinity output files at the end of the run. Default files are removed (large and numerous).|
 |-Trin_glue | INTEGER | number of overlapping reads to join Inchworm (k-mer) contigs in Trinity (default 1) |
@@ -86,6 +86,8 @@ We highly recommend you to run dnaPipeTE on multiple cpu. Most of the steps are 
         danio, "ciona intestinalis" drosophila, anopheles, elegans,
         diatoaea, artiodactyl, arabidopsis, rice, wheat, and maize
   ```
+  
+  * `-RM_lib` is equivalent to `-lib` in the standalone version of RepeatMasker. Using `-RM_lib` you can specify a personal TE database in fasta. The format must follow the RepeatMasker nomenclature: `>TE_name#Class/Subclass`
 
   * `-RM_t` or RepeatMasker threshold. This parameter allows you to control the sensitivity level of the annotation. Sometimes, especially if you work with a species with a few relatives in Rebpase, the annotation given to your dnaPipeTE contigs by RepeatMasker can be wrong. To control this, you can set a threshold such as only the RepeatMasker hits covering enough % of the dnaPipeTE contig will be kept. Otherwise the contig will be classified as unknown. For example, with `-RM_t 0.20` the RepeatMasker hit must cover at least 20% of the contig to be kept.
 
